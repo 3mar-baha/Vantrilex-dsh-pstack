@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Vantrilex-dsh-pstack",
+    "description": "Vantrilex-dsh-pstack, derived from Lauren Tan's pstack and adapted for DeepSeek Harness: type /poteto-mode with a task and it matches one of twenty-two playbooks, copies that playbook's steps into the task list verbatim, and routes to the bundled skills for design, delegation, verification, and prose. The remaining skills stay user-invoked: type /unslop, /tdd, /why, /how, /figure-it-out, /create-verification-skill, or /setup-pstack directly. Adds no model requests of its own. It reads your session logs only when you run a skill that mines history (/recall, /correct, /eval). Cursor-only steps (Bugbot, Cursor Automations, cloud agents) are skipped with a one-line note; Cursor's /loop maps to a scheduled task. Turning it off removes the skills and leaves your files untouched.",
+    "detail": "docs/DETAIL.md"
+  }
+}

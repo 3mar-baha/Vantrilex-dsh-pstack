@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64" role="img" aria-label="Vantrilex-dsh-pstack">
+  <defs>
+    <linearGradient id="vgold" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#F7C873"/>
+      <stop offset="1" stop-color="#D99928"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="#232055"/>
+  <rect x="2" y="2" width="60" height="60" rx="14" fill="none" stroke="#3B3680" stroke-width="2"/>
+  <rect x="12" y="42" width="40" height="10" rx="5" fill="#8A6D1F" opacity="0.55"/>
+  <rect x="15" y="30" width="34" height="10" rx="5" fill="#C99A2E" opacity="0.85"/>
+  <rect x="18" y="18" width="28" height="10" rx="5" fill="url(#vgold)"/>
+  <path d="M24 23h16" stroke="#232055" stroke-width="2.5" stroke-linecap="round" opacity="0.8"/>
+  <path d="M27 35h10" stroke="#232055" stroke-width="2.5" stroke-linecap="round" opacity="0.6"/>
+  <circle cx="32" cy="11" r="3" fill="#F7C873"/>
+</svg>

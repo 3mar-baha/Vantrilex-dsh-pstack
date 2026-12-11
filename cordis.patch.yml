@@ -1,0 +1,7 @@
+# pstack bundle patch: mount the pstack skill provider into the host skill registry.
+# Its row is host-plane, so every agent preset's scope chain merges the skills it
+# registers. Later layers (the profile's own cordis.patch.yml and --patch overlays) can
+# still address this row by id.
+- insert:
+    - id: pstack
+      name: 'pstack-dsh'

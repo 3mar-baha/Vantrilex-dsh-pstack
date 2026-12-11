@@ -1,0 +1,48 @@
+{
+  "name": "vantrilex-dsh-pstack",
+  "version": "0.15.51",
+  "private": true,
+  "type": "module",
+  "description": "Vantrilex-dsh-pstack: derived from Lauren Tan's upstream pstack, adapted for DeepSeek Harness: poteto-mode routing, 22 playbooks, 60 skills (24 of them principles), verification machinery.",
+  "license": "MIT",
+  "author": "Lauren Tan (pstack); DSH port by Omar",
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "homepage": "https://github.com/3mar-baha/Vantrilex-dsh-pstack",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/3mar-baha/Vantrilex-dsh-pstack"
+  },
+  "exports": {
+    ".": "./index.js",
+    "./locale/*.json": "./locale/*.json",
+    "./icon": "./icon.svg"
+  },
+  "files": [
+    "index.js",
+    "cordis.patch.yml",
+    "locale/*.json",
+    "docs",
+    "icon.svg",
+    "skills",
+    "agents",
+    "scripts",
+    "test",
+    "README.md",
+    "LICENSE",
+    "plugin.json"
+  ],
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "pstackUpstream": {
+      "repository": "https://github.com/cursor/plugins",
+      "commit": "aa9d1dfec8a1e0a24e6cd71fb4f85d8ce66e75cb",
+      "version": "0.15.51",
+      "license": "MIT",
+      "author": "Lauren Tan"
+    }
+  }
+}
