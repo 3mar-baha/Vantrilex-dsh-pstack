@@ -1,0 +1,1768 @@
+{
+  "version": 1,
+  "generated_from": [
+    "skills/poteto-help/SKILL.md Pick-a-skill table",
+    "skills/poteto-help/SKILL.md Close-calls",
+    "skills/poteto-mode/SKILL.md Non-negotiables"
+  ],
+  "entries": [
+    {
+      "name": "architect",
+      "path": "skills/architect/SKILL.md",
+      "triggers": [
+        "Settle types and module shape before code that crosses a function boundary",
+        "design module structure",
+        "architect this"
+      ],
+      "exclusions": [
+        "code already shaped"
+      ],
+      "cost": "medium",
+      "kind": "workflow",
+      "playbook_hint": "feature"
+    },
+    {
+      "name": "arena",
+      "path": "skills/arena/SKILL.md",
+      "triggers": [
+        "Get several attempts at one brief, merged into the best one",
+        "arena this brief",
+        "competing prototypes same brief"
+      ],
+      "exclusions": [
+        "split work into slices",
+        "single attempt enough"
+      ],
+      "cost": "high",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "automate-me",
+      "path": "skills/automate-me/SKILL.md",
+      "triggers": [
+        "Turn their own working habits into a personal mode skill",
+        "automate me personal mode",
+        "capture preferences into skill"
+      ],
+      "exclusions": [
+        "use poteto-mode directly"
+      ],
+      "cost": "medium",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "benchmark-checklist",
+      "path": "skills/benchmark-checklist/SKILL.md",
+      "triggers": [
+        "Vet a performance number before reporting or acting on it",
+        "check speedup regression measurement",
+        "vet benchmark before report"
+      ],
+      "exclusions": [
+        "no number measured"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": "perf-issue"
+    },
+    {
+      "name": "blast-radius",
+      "path": "skills/blast-radius/SKILL.md",
+      "triggers": [
+        "Know what a small diff could break outside itself",
+        "what could this break",
+        "blast radius of change"
+      ],
+      "exclusions": [
+        "review diff itself only"
+      ],
+      "cost": "medium",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "bro",
+      "path": "skills/bro/SKILL.md",
+      "triggers": [
+        "Hear the last reply again in plain words",
+        "restate last message plainly"
+      ],
+      "exclusions": [
+        "new task work"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "correct",
+      "path": "skills/correct/SKILL.md",
+      "triggers": [
+        "Stop agents from repeating the same mistakes in this repo",
+        "encode fix lint type test",
+        "recurring agent mistake"
+      ],
+      "exclusions": [
+        "one-off mistake",
+        "audit prose top-down"
+      ],
+      "cost": "medium",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "create-formal-verification-skill",
+      "path": "skills/create-formal-verification-skill/SKILL.md",
+      "triggers": [
+        "Formally verify a race, invariant, or other property that tests rarely reach",
+        "model-check race prove invariant"
+      ],
+      "exclusions": [
+        "scripted app driving only",
+        "no concurrency race invariant"
+      ],
+      "cost": "high",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "create-verification-skill",
+      "path": "skills/create-verification-skill/SKILL.md",
+      "triggers": [
+        "Give agents a scripted way to drive the app and prove behavior",
+        "make control skill for repo",
+        "no scripted way to prove UI"
+      ],
+      "exclusions": [
+        "formal verification race invariant",
+        "one-off bug fix"
+      ],
+      "cost": "high",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "figure-it-out",
+      "path": "skills/figure-it-out/SKILL.md",
+      "triggers": [
+        "Run a large or cross-cutting change, or one to review after stepping away",
+        "caller-wide migration",
+        "no narrower playbook fits",
+        "large migration ambitious multi-part change"
+      ],
+      "exclusions": [
+        "focused single-file edit",
+        "narrower playbook fits"
+      ],
+      "cost": "high",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "how",
+      "path": "skills/how/SKILL.md",
+      "triggers": [
+        "Know how code works now, or where new code should live",
+        "code walkthrough before change",
+        "where should this live"
+      ],
+      "exclusions": [
+        "why-shaped question",
+        "reasons or rationale question"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "in-your-own-words",
+      "path": "skills/in-your-own-words/SKILL.md",
+      "triggers": [
+        "Check that the agent understood their goal and the problem before it starts",
+        "restate goal in own words"
+      ],
+      "exclusions": [
+        "code change request"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "interrogate",
+      "path": "skills/interrogate/SKILL.md",
+      "triggers": [
+        "Have different models review a diff and try to break it",
+        "adversarial review challenge code",
+        "stress test design"
+      ],
+      "exclusions": [
+        "blast radius outside diff only",
+        "pre-code design"
+      ],
+      "cost": "high",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "ketchup",
+      "path": "skills/ketchup/SKILL.md",
+      "triggers": [
+        "Catch up on what changed in this chat since their last message",
+        "list items waiting on me"
+      ],
+      "exclusions": [
+        "video slides",
+        "recent work across chats"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "ketchup-video",
+      "path": "skills/ketchup-video/SKILL.md",
+      "triggers": [
+        "Catch up like /ketchup, in a short subtitled video of slides",
+        "ketchup as video"
+      ],
+      "exclusions": [
+        "text-only catchup",
+        "no video requested"
+      ],
+      "cost": "high",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "maintain-formal-verification-skill",
+      "path": "skills/maintain-formal-verification-skill/SKILL.md",
+      "triggers": [
+        "Bring a formal verification back in line after the code it covers changed",
+        "is model still true to code drift or bug"
+      ],
+      "exclusions": [
+        "no formal verification exists",
+        "scripted verification only"
+      ],
+      "cost": "high",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "maintain-verification-skill",
+      "path": "skills/maintain-verification-skill/SKILL.md",
+      "triggers": [
+        "Bring a verification skill and its feature map back in line with the app",
+        "audit verify skill"
+      ],
+      "exclusions": [
+        "no verification skill exists",
+        "formal verification only"
+      ],
+      "cost": "high",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "make-bot-ui",
+      "path": "skills/make-bot-ui/SKILL.md",
+      "triggers": [
+        "Build a page whose buttons wake a Grok Bot over a webhook",
+        "bot UI webhook page"
+      ],
+      "exclusions": [
+        "no webhook bot requested"
+      ],
+      "cost": "high",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "no-comments",
+      "path": "skills/no-comments/SKILL.md",
+      "triggers": [
+        "Strip comments before review, using a reviewer that didn't write them",
+        "comment sicko review"
+      ],
+      "exclusions": [
+        "prose cleanup"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "no-prose",
+      "path": "skills/no-prose/SKILL.md",
+      "triggers": [
+        "Audit agent-facing prose, replace enforceable rules with code and checks",
+        "prune prose by blinded ablation"
+      ],
+      "exclusions": [
+        "recurring agent mistake fix"
+      ],
+      "cost": "medium",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "poteto-help",
+      "path": "skills/poteto-help/SKILL.md",
+      "triggers": [
+        "Find their way around pstack",
+        "pick skill for situation",
+        "how to use pstack help"
+      ],
+      "exclusions": [
+        "task work request do work"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "poteto-mode",
+      "path": "skills/poteto-mode/SKILL.md",
+      "triggers": [
+        "Do any non-trivial task with rigor",
+        "run poteto mode",
+        "work in poteto style"
+      ],
+      "exclusions": [
+        "help question about pstack",
+        "setup question"
+      ],
+      "cost": "medium",
+      "kind": "mode",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-attack-the-premise",
+      "path": "skills/principle-attack-the-premise/SKILL.md",
+      "triggers": [
+        "two fixes share premise failed same gate",
+        "test premise directly"
+      ],
+      "exclusions": [
+        "single failure"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-boundary-discipline",
+      "path": "skills/principle-boundary-discipline/SKILL.md",
+      "triggers": [
+        "wiring validation error handling framework adapter",
+        "guards at system boundaries"
+      ],
+      "exclusions": [
+        "pure business logic"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-build-the-lever",
+      "path": "skills/principle-build-the-lever/SKILL.md",
+      "triggers": [
+        "non-trivial work build tool",
+        "codemod script generator proves it"
+      ],
+      "exclusions": [
+        "one-line trivial edit"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-encode-lessons-in-structure",
+      "path": "skills/principle-encode-lessons-in-structure/SKILL.md",
+      "triggers": [
+        "writing same instruction second time",
+        "encode lint metadata runtime check"
+      ],
+      "exclusions": [
+        "one-off instruction"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-exhaust-the-design-space",
+      "path": "skills/principle-exhaust-the-design-space/SKILL.md",
+      "triggers": [
+        "novel interaction architectural decision no precedent",
+        "build competing prototypes compare"
+      ],
+      "exclusions": [
+        "routine edit with precedent"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-experience-first",
+      "path": "skills/principle-experience-first/SKILL.md",
+      "triggers": [
+        "product UX feature scope tradeoff",
+        "choose user delight over convenience"
+      ],
+      "exclusions": [
+        "pure implementation tradeoff"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-explain-the-number",
+      "path": "skills/principle-explain-the-number/SKILL.md",
+      "triggers": [
+        "before measure trust report number",
+        "speedup regression throughput latency eval limit"
+      ],
+      "exclusions": [
+        "no number measured"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-fix-root-causes",
+      "path": "skills/principle-fix-root-causes/SKILL.md",
+      "triggers": [
+        "debugging trace symptom first place wrong",
+        "fix root cause legitimate guard"
+      ],
+      "exclusions": [
+        "surface symptom guard only"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-foundational-thinking",
+      "path": "skills/principle-foundational-thinking/SKILL.md",
+      "triggers": [
+        "before writing logic core types",
+        "scaffold vs feature sequencing",
+        "concurrent actors share"
+      ],
+      "exclusions": [
+        "prose shaping"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-guard-the-context-window",
+      "path": "skills/principle-guard-the-context-window/SKILL.md",
+      "triggers": [
+        "context filling large outputs long files",
+        "route bulk to subagents summaries"
+      ],
+      "exclusions": [
+        "small focused context"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-laziness-protocol",
+      "path": "skills/principle-laziness-protocol/SKILL.md",
+      "triggers": [
+        "refactoring sizing diff",
+        "tempted to add abstraction",
+        "bias deletion smallest change"
+      ],
+      "exclusions": [
+        "novel architecture decision"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-make-operations-idempotent",
+      "path": "skills/principle-make-operations-idempotent/SKILL.md",
+      "triggers": [
+        "design commands lifecycle steps loops crashes retries",
+        "converge same end state"
+      ],
+      "exclusions": [
+        "one-shot no retry"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-migrate-callers-then-delete-legacy-apis",
+      "path": "skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
+      "triggers": [
+        "introduce new internal API old callers exist",
+        "migrate delete in one wave"
+      ],
+      "exclusions": [
+        "no old callers"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-minimize-reader-load",
+      "path": "skills/principle-minimize-reader-load/SKILL.md",
+      "triggers": [
+        "review shaping code hard to trace",
+        "collapse one-caller wrapper shrink mutable scope"
+      ],
+      "exclusions": [
+        "novel UX tradeoff"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-model-the-domain",
+      "path": "skills/principle-model-the-domain/SKILL.md",
+      "triggers": [
+        "stateful logic branches shape assumption",
+        "encode domain state machine typed model"
+      ],
+      "exclusions": [
+        "stateless trivial logic"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-never-block-on-the-human",
+      "path": "skills/principle-never-block-on-the-human/SKILL.md",
+      "triggers": [
+        "tempted ask should I do reversible work",
+        "proceed present result"
+      ],
+      "exclusions": [
+        "irreversible write deploy force-push"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-outcome-oriented-execution",
+      "path": "skills/principle-outcome-oriented-execution/SKILL.md",
+      "triggers": [
+        "planned rewrite migration phase boundaries",
+        "converge target architecture"
+      ],
+      "exclusions": [
+        "preserve compatibility intermediate"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-prove-it-works",
+      "path": "skills/principle-prove-it-works/SKILL.md",
+      "triggers": [
+        "after task before done verify real artifact",
+        "run feature read value inspect diff"
+      ],
+      "exclusions": [
+        "proxy it compiles only"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-redesign-from-first-principles",
+      "path": "skills/principle-redesign-from-first-principles/SKILL.md",
+      "triggers": [
+        "integrate new requirement existing design",
+        "redesign as if foundational"
+      ],
+      "exclusions": [
+        "greenfield design"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-separate-before-serializing-shared-state",
+      "path": "skills/principle-separate-before-serializing-shared-state/SKILL.md",
+      "triggers": [
+        "concurrent actors write same file branch key",
+        "eliminate sharing first"
+      ],
+      "exclusions": [
+        "single writer"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-sequence-verifiable-units",
+      "path": "skills/principle-sequence-verifiable-units/SKILL.md",
+      "triggers": [
+        "multi-step work sweeps migrations similar edits",
+        "stack commits verifiable units"
+      ],
+      "exclusions": [
+        "single-step task"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-subtract-before-you-add",
+      "path": "skills/principle-subtract-before-you-add/SKILL.md",
+      "triggers": [
+        "sequence addition refactor rewrite",
+        "remove dead weight first"
+      ],
+      "exclusions": [
+        "greenfield addition"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-test-behavior-not-implementation",
+      "path": "skills/principle-test-behavior-not-implementation/SKILL.md",
+      "triggers": [
+        "write change keep test assert observable behavior",
+        "fail when behavior breaks"
+      ],
+      "exclusions": [
+        "assert internals"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-type-system-discipline",
+      "path": "skills/principle-type-system-discipline/SKILL.md",
+      "triggers": [
+        "design types signature statically typed",
+        "make illegal states unrepresentable brand primitives"
+      ],
+      "exclusions": [
+        "untyped language"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "recall",
+      "path": "skills/recall/SKILL.md",
+      "triggers": [
+        "Catch up on their own recent work on a topic",
+        "recall my work on X",
+        "where did I leave off"
+      ],
+      "exclusions": [
+        "this chat only since last message"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "reframe",
+      "path": "skills/reframe/SKILL.md",
+      "triggers": [
+        "Learn the expert words for what they are building",
+        "borrow words from neighboring fields",
+        "rewrite description with expert words"
+      ],
+      "exclusions": [
+        "code change request"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "reflect",
+      "path": "skills/reflect/SKILL.md",
+      "triggers": [
+        "Turn what a finished task taught into skill edits",
+        "reflect on session learnings"
+      ],
+      "exclusions": [
+        "no finished task"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "setup-pstack",
+      "path": "skills/setup-pstack/SKILL.md",
+      "triggers": [
+        "configure pstack models",
+        "Pick a model for each role and a reasoning budget",
+        "pstack budget setup"
+      ],
+      "exclusions": [
+        "all task work"
+      ],
+      "cost": "low",
+      "kind": "setup",
+      "playbook_hint": null
+    },
+    {
+      "name": "sharpen",
+      "path": "skills/sharpen/SKILL.md",
+      "triggers": [
+        "Get a prompt rewritten deeper, not bigger, before sending it",
+        "sharpen prompt before sending",
+        "deeper not bigger prompt"
+      ],
+      "exclusions": [
+        "do the task itself"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "show-me-your-work",
+      "path": "skills/show-me-your-work/SKILL.md",
+      "triggers": [
+        "Keep a decision log during a run, and review it afterward",
+        "decision trail TSV for unattended work"
+      ],
+      "exclusions": [
+        "short focused task"
+      ],
+      "cost": "medium",
+      "kind": "workflow",
+      "playbook_hint": "autonomous-run"
+    },
+    {
+      "name": "statechart",
+      "path": "skills/statechart/SKILL.md",
+      "triggers": [
+        "Show a TLA+ model or a Lean 4 proof as Mermaid charts",
+        "shortest path to rule break unproven gap"
+      ],
+      "exclusions": [
+        "no TLA+ Lean model"
+      ],
+      "cost": "medium",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "swarm",
+      "path": "skills/swarm/SKILL.md",
+      "triggers": [
+        "Run parallel checks over slices, or race workers, as cloud agents",
+        "swarm parallel coverage",
+        "fan out workers"
+      ],
+      "exclusions": [
+        "same brief merged",
+        "single worker enough"
+      ],
+      "cost": "high",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "tdd",
+      "path": "skills/tdd/SKILL.md",
+      "triggers": [
+        "Fix a bug test-first when a cheap local test exists",
+        "write failing test first"
+      ],
+      "exclusions": [
+        "typo fix",
+        "no cheap local test",
+        "integration-heavy unclear test path"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": "bug-fix"
+    },
+    {
+      "name": "teach",
+      "path": "skills/teach/SKILL.md",
+      "triggers": [
+        "Understand a change or subsystem, explained plainly",
+        "teach me this subsystem",
+        "explain change plainly"
+      ],
+      "exclusions": [
+        "just how it works",
+        "just why it is shaped"
+      ],
+      "cost": "medium",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "technical-writing",
+      "path": "skills/technical-writing/SKILL.md",
+      "triggers": [
+        "Write docs, an RFC, a README, a PR description, or a commit message to a standard",
+        "docs to standard Diataxis"
+      ],
+      "exclusions": [
+        "code change only"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "typescript-best-practices",
+      "path": "skills/typescript-best-practices/SKILL.md",
+      "triggers": [
+        "Apply TypeScript rules to .ts or .tsx work",
+        "edit ts tsx file"
+      ],
+      "exclusions": [
+        "non-TypeScript work"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "unslop",
+      "path": "skills/unslop/SKILL.md",
+      "triggers": [
+        "Clean AI tells out of prose",
+        "unslop writing"
+      ],
+      "exclusions": [
+        "code change"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "why",
+      "path": "skills/why/SKILL.md",
+      "triggers": [
+        "Know why code is shaped this way, or where a number came from",
+        "design rationale regression postmortem",
+        "why shaped this way"
+      ],
+      "exclusions": [
+        "how it works walkthrough"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": null
+    }
+  ],
+  "skills": [
+    {
+      "name": "architect",
+      "path": "skills/architect/SKILL.md",
+      "triggers": [
+        "Settle types and module shape before code that crosses a function boundary",
+        "design module structure",
+        "architect this"
+      ],
+      "exclusions": [
+        "code already shaped"
+      ],
+      "cost": "medium",
+      "kind": "workflow",
+      "playbook_hint": "feature"
+    },
+    {
+      "name": "arena",
+      "path": "skills/arena/SKILL.md",
+      "triggers": [
+        "Get several attempts at one brief, merged into the best one",
+        "arena this brief",
+        "competing prototypes same brief"
+      ],
+      "exclusions": [
+        "split work into slices",
+        "single attempt enough"
+      ],
+      "cost": "high",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "automate-me",
+      "path": "skills/automate-me/SKILL.md",
+      "triggers": [
+        "Turn their own working habits into a personal mode skill",
+        "automate me personal mode",
+        "capture preferences into skill"
+      ],
+      "exclusions": [
+        "use poteto-mode directly"
+      ],
+      "cost": "medium",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "benchmark-checklist",
+      "path": "skills/benchmark-checklist/SKILL.md",
+      "triggers": [
+        "Vet a performance number before reporting or acting on it",
+        "check speedup regression measurement",
+        "vet benchmark before report"
+      ],
+      "exclusions": [
+        "no number measured"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": "perf-issue"
+    },
+    {
+      "name": "blast-radius",
+      "path": "skills/blast-radius/SKILL.md",
+      "triggers": [
+        "Know what a small diff could break outside itself",
+        "what could this break",
+        "blast radius of change"
+      ],
+      "exclusions": [
+        "review diff itself only"
+      ],
+      "cost": "medium",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "bro",
+      "path": "skills/bro/SKILL.md",
+      "triggers": [
+        "Hear the last reply again in plain words",
+        "restate last message plainly"
+      ],
+      "exclusions": [
+        "new task work"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "correct",
+      "path": "skills/correct/SKILL.md",
+      "triggers": [
+        "Stop agents from repeating the same mistakes in this repo",
+        "encode fix lint type test",
+        "recurring agent mistake"
+      ],
+      "exclusions": [
+        "one-off mistake",
+        "audit prose top-down"
+      ],
+      "cost": "medium",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "create-formal-verification-skill",
+      "path": "skills/create-formal-verification-skill/SKILL.md",
+      "triggers": [
+        "Formally verify a race, invariant, or other property that tests rarely reach",
+        "model-check race prove invariant"
+      ],
+      "exclusions": [
+        "scripted app driving only",
+        "no concurrency race invariant"
+      ],
+      "cost": "high",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "create-verification-skill",
+      "path": "skills/create-verification-skill/SKILL.md",
+      "triggers": [
+        "Give agents a scripted way to drive the app and prove behavior",
+        "make control skill for repo",
+        "no scripted way to prove UI"
+      ],
+      "exclusions": [
+        "formal verification race invariant",
+        "one-off bug fix"
+      ],
+      "cost": "high",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "figure-it-out",
+      "path": "skills/figure-it-out/SKILL.md",
+      "triggers": [
+        "Run a large or cross-cutting change, or one to review after stepping away",
+        "caller-wide migration",
+        "no narrower playbook fits",
+        "large migration ambitious multi-part change"
+      ],
+      "exclusions": [
+        "focused single-file edit",
+        "narrower playbook fits"
+      ],
+      "cost": "high",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "how",
+      "path": "skills/how/SKILL.md",
+      "triggers": [
+        "Know how code works now, or where new code should live",
+        "code walkthrough before change",
+        "where should this live"
+      ],
+      "exclusions": [
+        "why-shaped question",
+        "reasons or rationale question"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "in-your-own-words",
+      "path": "skills/in-your-own-words/SKILL.md",
+      "triggers": [
+        "Check that the agent understood their goal and the problem before it starts",
+        "restate goal in own words"
+      ],
+      "exclusions": [
+        "code change request"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "interrogate",
+      "path": "skills/interrogate/SKILL.md",
+      "triggers": [
+        "Have different models review a diff and try to break it",
+        "adversarial review challenge code",
+        "stress test design"
+      ],
+      "exclusions": [
+        "blast radius outside diff only",
+        "pre-code design"
+      ],
+      "cost": "high",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "ketchup",
+      "path": "skills/ketchup/SKILL.md",
+      "triggers": [
+        "Catch up on what changed in this chat since their last message",
+        "list items waiting on me"
+      ],
+      "exclusions": [
+        "video slides",
+        "recent work across chats"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "ketchup-video",
+      "path": "skills/ketchup-video/SKILL.md",
+      "triggers": [
+        "Catch up like /ketchup, in a short subtitled video of slides",
+        "ketchup as video"
+      ],
+      "exclusions": [
+        "text-only catchup",
+        "no video requested"
+      ],
+      "cost": "high",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "maintain-formal-verification-skill",
+      "path": "skills/maintain-formal-verification-skill/SKILL.md",
+      "triggers": [
+        "Bring a formal verification back in line after the code it covers changed",
+        "is model still true to code drift or bug"
+      ],
+      "exclusions": [
+        "no formal verification exists",
+        "scripted verification only"
+      ],
+      "cost": "high",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "maintain-verification-skill",
+      "path": "skills/maintain-verification-skill/SKILL.md",
+      "triggers": [
+        "Bring a verification skill and its feature map back in line with the app",
+        "audit verify skill"
+      ],
+      "exclusions": [
+        "no verification skill exists",
+        "formal verification only"
+      ],
+      "cost": "high",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "make-bot-ui",
+      "path": "skills/make-bot-ui/SKILL.md",
+      "triggers": [
+        "Build a page whose buttons wake a Grok Bot over a webhook",
+        "bot UI webhook page"
+      ],
+      "exclusions": [
+        "no webhook bot requested"
+      ],
+      "cost": "high",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "no-comments",
+      "path": "skills/no-comments/SKILL.md",
+      "triggers": [
+        "Strip comments before review, using a reviewer that didn't write them",
+        "comment sicko review"
+      ],
+      "exclusions": [
+        "prose cleanup"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "no-prose",
+      "path": "skills/no-prose/SKILL.md",
+      "triggers": [
+        "Audit agent-facing prose, replace enforceable rules with code and checks",
+        "prune prose by blinded ablation"
+      ],
+      "exclusions": [
+        "recurring agent mistake fix"
+      ],
+      "cost": "medium",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "poteto-help",
+      "path": "skills/poteto-help/SKILL.md",
+      "triggers": [
+        "Find their way around pstack",
+        "pick skill for situation",
+        "how to use pstack help"
+      ],
+      "exclusions": [
+        "task work request do work"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "poteto-mode",
+      "path": "skills/poteto-mode/SKILL.md",
+      "triggers": [
+        "Do any non-trivial task with rigor",
+        "run poteto mode",
+        "work in poteto style"
+      ],
+      "exclusions": [
+        "help question about pstack",
+        "setup question"
+      ],
+      "cost": "medium",
+      "kind": "mode",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-attack-the-premise",
+      "path": "skills/principle-attack-the-premise/SKILL.md",
+      "triggers": [
+        "two fixes share premise failed same gate",
+        "test premise directly"
+      ],
+      "exclusions": [
+        "single failure"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-boundary-discipline",
+      "path": "skills/principle-boundary-discipline/SKILL.md",
+      "triggers": [
+        "wiring validation error handling framework adapter",
+        "guards at system boundaries"
+      ],
+      "exclusions": [
+        "pure business logic"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-build-the-lever",
+      "path": "skills/principle-build-the-lever/SKILL.md",
+      "triggers": [
+        "non-trivial work build tool",
+        "codemod script generator proves it"
+      ],
+      "exclusions": [
+        "one-line trivial edit"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-encode-lessons-in-structure",
+      "path": "skills/principle-encode-lessons-in-structure/SKILL.md",
+      "triggers": [
+        "writing same instruction second time",
+        "encode lint metadata runtime check"
+      ],
+      "exclusions": [
+        "one-off instruction"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-exhaust-the-design-space",
+      "path": "skills/principle-exhaust-the-design-space/SKILL.md",
+      "triggers": [
+        "novel interaction architectural decision no precedent",
+        "build competing prototypes compare"
+      ],
+      "exclusions": [
+        "routine edit with precedent"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-experience-first",
+      "path": "skills/principle-experience-first/SKILL.md",
+      "triggers": [
+        "product UX feature scope tradeoff",
+        "choose user delight over convenience"
+      ],
+      "exclusions": [
+        "pure implementation tradeoff"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-explain-the-number",
+      "path": "skills/principle-explain-the-number/SKILL.md",
+      "triggers": [
+        "before measure trust report number",
+        "speedup regression throughput latency eval limit"
+      ],
+      "exclusions": [
+        "no number measured"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-fix-root-causes",
+      "path": "skills/principle-fix-root-causes/SKILL.md",
+      "triggers": [
+        "debugging trace symptom first place wrong",
+        "fix root cause legitimate guard"
+      ],
+      "exclusions": [
+        "surface symptom guard only"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-foundational-thinking",
+      "path": "skills/principle-foundational-thinking/SKILL.md",
+      "triggers": [
+        "before writing logic core types",
+        "scaffold vs feature sequencing",
+        "concurrent actors share"
+      ],
+      "exclusions": [
+        "prose shaping"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-guard-the-context-window",
+      "path": "skills/principle-guard-the-context-window/SKILL.md",
+      "triggers": [
+        "context filling large outputs long files",
+        "route bulk to subagents summaries"
+      ],
+      "exclusions": [
+        "small focused context"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-laziness-protocol",
+      "path": "skills/principle-laziness-protocol/SKILL.md",
+      "triggers": [
+        "refactoring sizing diff",
+        "tempted to add abstraction",
+        "bias deletion smallest change"
+      ],
+      "exclusions": [
+        "novel architecture decision"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-make-operations-idempotent",
+      "path": "skills/principle-make-operations-idempotent/SKILL.md",
+      "triggers": [
+        "design commands lifecycle steps loops crashes retries",
+        "converge same end state"
+      ],
+      "exclusions": [
+        "one-shot no retry"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-migrate-callers-then-delete-legacy-apis",
+      "path": "skills/principle-migrate-callers-then-delete-legacy-apis/SKILL.md",
+      "triggers": [
+        "introduce new internal API old callers exist",
+        "migrate delete in one wave"
+      ],
+      "exclusions": [
+        "no old callers"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-minimize-reader-load",
+      "path": "skills/principle-minimize-reader-load/SKILL.md",
+      "triggers": [
+        "review shaping code hard to trace",
+        "collapse one-caller wrapper shrink mutable scope"
+      ],
+      "exclusions": [
+        "novel UX tradeoff"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-model-the-domain",
+      "path": "skills/principle-model-the-domain/SKILL.md",
+      "triggers": [
+        "stateful logic branches shape assumption",
+        "encode domain state machine typed model"
+      ],
+      "exclusions": [
+        "stateless trivial logic"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-never-block-on-the-human",
+      "path": "skills/principle-never-block-on-the-human/SKILL.md",
+      "triggers": [
+        "tempted ask should I do reversible work",
+        "proceed present result"
+      ],
+      "exclusions": [
+        "irreversible write deploy force-push"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-outcome-oriented-execution",
+      "path": "skills/principle-outcome-oriented-execution/SKILL.md",
+      "triggers": [
+        "planned rewrite migration phase boundaries",
+        "converge target architecture"
+      ],
+      "exclusions": [
+        "preserve compatibility intermediate"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-prove-it-works",
+      "path": "skills/principle-prove-it-works/SKILL.md",
+      "triggers": [
+        "after task before done verify real artifact",
+        "run feature read value inspect diff"
+      ],
+      "exclusions": [
+        "proxy it compiles only"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-redesign-from-first-principles",
+      "path": "skills/principle-redesign-from-first-principles/SKILL.md",
+      "triggers": [
+        "integrate new requirement existing design",
+        "redesign as if foundational"
+      ],
+      "exclusions": [
+        "greenfield design"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-separate-before-serializing-shared-state",
+      "path": "skills/principle-separate-before-serializing-shared-state/SKILL.md",
+      "triggers": [
+        "concurrent actors write same file branch key",
+        "eliminate sharing first"
+      ],
+      "exclusions": [
+        "single writer"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-sequence-verifiable-units",
+      "path": "skills/principle-sequence-verifiable-units/SKILL.md",
+      "triggers": [
+        "multi-step work sweeps migrations similar edits",
+        "stack commits verifiable units"
+      ],
+      "exclusions": [
+        "single-step task"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-subtract-before-you-add",
+      "path": "skills/principle-subtract-before-you-add/SKILL.md",
+      "triggers": [
+        "sequence addition refactor rewrite",
+        "remove dead weight first"
+      ],
+      "exclusions": [
+        "greenfield addition"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-test-behavior-not-implementation",
+      "path": "skills/principle-test-behavior-not-implementation/SKILL.md",
+      "triggers": [
+        "write change keep test assert observable behavior",
+        "fail when behavior breaks"
+      ],
+      "exclusions": [
+        "assert internals"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "principle-type-system-discipline",
+      "path": "skills/principle-type-system-discipline/SKILL.md",
+      "triggers": [
+        "design types signature statically typed",
+        "make illegal states unrepresentable brand primitives"
+      ],
+      "exclusions": [
+        "untyped language"
+      ],
+      "cost": "low",
+      "kind": "principle",
+      "playbook_hint": null
+    },
+    {
+      "name": "recall",
+      "path": "skills/recall/SKILL.md",
+      "triggers": [
+        "Catch up on their own recent work on a topic",
+        "recall my work on X",
+        "where did I leave off"
+      ],
+      "exclusions": [
+        "this chat only since last message"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "reframe",
+      "path": "skills/reframe/SKILL.md",
+      "triggers": [
+        "Learn the expert words for what they are building",
+        "borrow words from neighboring fields",
+        "rewrite description with expert words"
+      ],
+      "exclusions": [
+        "code change request"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "reflect",
+      "path": "skills/reflect/SKILL.md",
+      "triggers": [
+        "Turn what a finished task taught into skill edits",
+        "reflect on session learnings"
+      ],
+      "exclusions": [
+        "no finished task"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "setup-pstack",
+      "path": "skills/setup-pstack/SKILL.md",
+      "triggers": [
+        "configure pstack models",
+        "Pick a model for each role and a reasoning budget",
+        "pstack budget setup"
+      ],
+      "exclusions": [
+        "all task work"
+      ],
+      "cost": "low",
+      "kind": "setup",
+      "playbook_hint": null
+    },
+    {
+      "name": "sharpen",
+      "path": "skills/sharpen/SKILL.md",
+      "triggers": [
+        "Get a prompt rewritten deeper, not bigger, before sending it",
+        "sharpen prompt before sending",
+        "deeper not bigger prompt"
+      ],
+      "exclusions": [
+        "do the task itself"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "show-me-your-work",
+      "path": "skills/show-me-your-work/SKILL.md",
+      "triggers": [
+        "Keep a decision log during a run, and review it afterward",
+        "decision trail TSV for unattended work"
+      ],
+      "exclusions": [
+        "short focused task"
+      ],
+      "cost": "medium",
+      "kind": "workflow",
+      "playbook_hint": "autonomous-run"
+    },
+    {
+      "name": "statechart",
+      "path": "skills/statechart/SKILL.md",
+      "triggers": [
+        "Show a TLA+ model or a Lean 4 proof as Mermaid charts",
+        "shortest path to rule break unproven gap"
+      ],
+      "exclusions": [
+        "no TLA+ Lean model"
+      ],
+      "cost": "medium",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "swarm",
+      "path": "skills/swarm/SKILL.md",
+      "triggers": [
+        "Run parallel checks over slices, or race workers, as cloud agents",
+        "swarm parallel coverage",
+        "fan out workers"
+      ],
+      "exclusions": [
+        "same brief merged",
+        "single worker enough"
+      ],
+      "cost": "high",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "tdd",
+      "path": "skills/tdd/SKILL.md",
+      "triggers": [
+        "Fix a bug test-first when a cheap local test exists",
+        "write failing test first"
+      ],
+      "exclusions": [
+        "typo fix",
+        "no cheap local test",
+        "integration-heavy unclear test path"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": "bug-fix"
+    },
+    {
+      "name": "teach",
+      "path": "skills/teach/SKILL.md",
+      "triggers": [
+        "Understand a change or subsystem, explained plainly",
+        "teach me this subsystem",
+        "explain change plainly"
+      ],
+      "exclusions": [
+        "just how it works",
+        "just why it is shaped"
+      ],
+      "cost": "medium",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "technical-writing",
+      "path": "skills/technical-writing/SKILL.md",
+      "triggers": [
+        "Write docs, an RFC, a README, a PR description, or a commit message to a standard",
+        "docs to standard Diataxis"
+      ],
+      "exclusions": [
+        "code change only"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "typescript-best-practices",
+      "path": "skills/typescript-best-practices/SKILL.md",
+      "triggers": [
+        "Apply TypeScript rules to .ts or .tsx work",
+        "edit ts tsx file"
+      ],
+      "exclusions": [
+        "non-TypeScript work"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "unslop",
+      "path": "skills/unslop/SKILL.md",
+      "triggers": [
+        "Clean AI tells out of prose",
+        "unslop writing"
+      ],
+      "exclusions": [
+        "code change"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": null
+    },
+    {
+      "name": "why",
+      "path": "skills/why/SKILL.md",
+      "triggers": [
+        "Know why code is shaped this way, or where a number came from",
+        "design rationale regression postmortem",
+        "why shaped this way"
+      ],
+      "exclusions": [
+        "how it works walkthrough"
+      ],
+      "cost": "low",
+      "kind": "workflow",
+      "playbook_hint": null
+    }
+  ]
+}

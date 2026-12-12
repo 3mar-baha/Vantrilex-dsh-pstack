@@ -29,6 +29,7 @@ The remaining triggers live only here:
 - PR status → the **Babysit** playbook, not Cursor's built-in babysit skill. Landing a green stack → the **Shipping** playbook.
 - Bot review comments → judge each on its merits.
 - Long or unattended work → **show-me-your-work**.
+- Before matching the task to a playbook, route skills automatically with `read <pstack>/skills/find-skills/SKILL.md in full, then its routing-index.json, then open <pstack>/skills/poteto-mode/playbooks/route-skills.md and follow it. Do not ask the operator to name a skill and do not wait for one. If the playbook returns no skill, proceed with the playbook match alone and say so in one line.
 
 ## Principles
 
